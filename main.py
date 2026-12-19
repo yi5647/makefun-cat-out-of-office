@@ -11,6 +11,7 @@ ENTRY = (
 
 
 def main() -> None:
+    # The judge gate: UTF-8 text of 1 to 200 characters, one line.
     if not 1 <= len(ENTRY) <= 200:
         raise ValueError("entry must be 1-200 characters")
     if "\n" in ENTRY:
